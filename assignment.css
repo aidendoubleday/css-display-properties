@@ -19,13 +19,15 @@ div img {
 /* Add your properties to the selectors below. Do not change anything above this line */
 
 .container1 {
-    height: 200px;
-    
+    height: 50px;
+    justify-content: space-around;
+    display: flex;
 }
 
 .container2 {
     height: 200px;
-    
+    align-items: center;
+    flex-direction: column;
 }
 
 .container3 {
